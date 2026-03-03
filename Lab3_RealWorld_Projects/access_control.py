@@ -1,0 +1,4 @@
+# access_control.py
+
+CONTROL_NUM = 6
+FAVORITE_ARTIST = "BRUNO MARS"
